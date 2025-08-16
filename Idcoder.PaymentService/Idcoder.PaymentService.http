@@ -1,0 +1,6 @@
+@Idcoder.PaymentService_HostAddress = http://localhost:5133
+
+GET {{Idcoder.PaymentService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
